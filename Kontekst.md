@@ -8,26 +8,26 @@ Wszystkie z trzech wyżej wymienionych aplikacji do zarządzania hotelem posiada
 
 <br />
 
-Hotel Arłamów wyróżnia się tym, że zachęca nas na wstępie do określenia swojego celu podróży (rodzinnie, sport, wypoczynek, biznes, inne) co pozwala na lepsze spersonalizowanie oferty na podstawie tej decyzji. 
+Hotel Arłamów wyróżnia się tym, że zachęca nas na wstępie do określenia swojego celu podróży (rodzinnie, sport, wypoczynek, biznes, inne) co pozwala na lepsze spersonalizowanie oferty na podstawie tej decyzji, ale również może powodować zagubienie użytkownika z powodu tego, że nie jest to typowe zachowanie w większości aplikacji.
 
 <br />
 
-Hotel Gołębiewski wyróżnia się możliwością zarezerwowania miejsca postojowego na wielopoziomowym parkingu.
+Hotel Gołębiewski wyróżnia się możliwością zarezerwowania miejsca postojowego na wielopoziomowym parkingu. Jeśli hotel dysponuje takim parkingiem może się to okazać przydatnym rozwiązaniem.
 
 <br />
 
-Hotel Swing wyróżnia się łatwością korzystania z bonu turystycznego poprzez ustawienie oddzielnej podstrony dla osób zainteresowanych wykorzystaniem go w tym miejscu.
+Hotel Swing wyróżnia się łatwością korzystania z bonu turystycznego poprzez ustawienie oddzielnej podstrony dla osób zainteresowanych wykorzystaniem go w tym miejscu. Ponieważ bon ten ostatnie czasy cieszył się dużą popularnością może być to dużym ułatwieniem dla użytkowników i zachęcić ich do skorzystania z tego bonu akurat w tym wybranym hotelu.
 
 <br />
 
-Postanowiliśmy zbudować aplikację, która posiada wszystkie niezbędne funkcjonalności, które posiadają inne systemy zarządzania hotelem. Naszą ofertę chcemy poszerzyć o unikalne funkcje, które nie posiadają żadne z trzech wyżej hoteli, a są to: 
-* możliwość przejrzenia historii rezerwacji oraz obecnych i przyszłych rezerwacji
-* wysłanie powiadomienia proszącego o serwis pokoi (wymiana pościeli, ręczników, sprzątanie)
-* zamówienia jedzenia do pokoju
+Postanowiliśmy zbudować aplikację, która posiada wszystkie niezbędne funkcjonalności, które posiadają inne systemy zarządzania hotelem. Naszą ofertę chcemy poszerzyć o unikalne funkcje, które nie posiadają żadne z trzech wyżej wymienionych hoteli, a są to: 
+* możliwość przejrzenia historii rezerwacji oraz obecnych i przyszłych rezerwacji dzięki możliwości założenia konta użytkownika,
+* wysłanie powiadomienia proszącego o serwis pokoi (wymiana pościeli, ręczników, sprzątanie),
+* zamówienia jedzenia do pokoju.
 
 <br />
 
-Pomimo iż hotel Arłamów posiada funkcjonalność, która na wstępie zachęca nas do określenia planu podróży co może pozwolić na dokładniejszą personalizację w stosunku do użytkownika, to postanowiliśmy zrezygnować z takiego rozwiązania. Chcemy aby nasza aplikacja była jak najbardziej prosta i czytelna, a wspomniana funkcjonalność obniża czytelność strony poprzez wprowadzenie użytkownika na wstępnie w nieoczekiwaną interakcje.
+Pomimo iż hotel Arłamów posiada funkcjonalność, która na wstępie zachęca nas do określenia planu podróży co może pozwolić na dokładniejszą personalizację w stosunku do użytkownika, to postanowiliśmy zrezygnować z takiego rozwiązania. Chcemy aby nasza aplikacja była jak najbardziej prosta i czytelna, a wspomniana funkcjonalność w naszej ocenie obniża czytelność strony poprzez wprowadzenie użytkownika na wstępnie w nieoczekiwaną interakcje.
 
 <br />
 
