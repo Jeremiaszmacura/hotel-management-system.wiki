@@ -6,11 +6,16 @@
 4. Architektura mikroserwisów
 5. Dobór technologii
 6. Określenie struktury projektu
-7. Podział pracy
-* Ogólny
-* * backend
-* * frontend
-* * baza danych
-* * architektura
-8. Szczegółowy - konkretne zadania w ramach powyższego podziału.
-9. Implementacja zaplanowanych zadań wraz z walidacją
+7. Zbudowanie poszczególnych części aplikacji oraz ich walidacja:
+* backend
+* * inicjalizacja serwera
+* * połączenie z bazą danych
+* * ...
+* frontend
+* * projekt szaty graficznej
+* * inicjalizacja aplikacji klienckiej
+* * ...
+* baza danych
+* * inicjalizacja bazy danych
+* * konteneryzacja bazy danych
+* * ...
